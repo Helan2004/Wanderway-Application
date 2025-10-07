@@ -1,0 +1,18 @@
+.vehicles {
+  text-align: center;
+  padding: 20px;
+}
+
+.vehicle-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.vehicle-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+}

@@ -1,0 +1,15 @@
+/* Make the app container fill the screen */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full height of the viewport */
+}
+
+/* Push footer to bottom */
+footer {
+  margin-top: auto;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}

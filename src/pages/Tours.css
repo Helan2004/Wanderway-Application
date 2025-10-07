@@ -1,0 +1,32 @@
+.tours {
+  text-align: center;
+  padding: 20px;
+}
+
+.tour-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.tour-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.tour-card button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tour-card button:hover {
+  background-color: #023e8a;
+}
